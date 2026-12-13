@@ -1,5 +1,12 @@
 # suprsend-android-sdk
 
+> 🚧 **This SDK (1.x and 2.x) is deprecated. Migrate to v3**
+>
+> v3 of the SuprSend Android SDK is in [suprsend-android-sdk](https://github.com/suprsend/suprsend-android-sdk). It uses the same artifact: bump `com.suprsend:native` to `3.0.0`. In 3.0, every server call is a `suspend` function or takes a callback, apps call `identify` on every launch, and the preferences API is rewritten.
+>
+> - For migrating to v3 from 2.x, follow this [guide](https://github.com/suprsend/suprsend-android-sdk/blob/main/docs/migration-guide.md)
+> - Refer the v3 SDK [documentation](https://github.com/suprsend/suprsend-android-sdk#readme)
+
 This repo contains two independent Gradle projects. Open **`old/`** or **`jwt/`** in Android Studio, not this parent folder.
 
 - `old/` — Android SDK 1.x (`library` + `androidApp`)
